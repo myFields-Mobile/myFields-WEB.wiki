@@ -1,5 +1,5 @@
 #Jade
-First create a [http://jade-lang.com/](Jade) template. Be sure to render it in index.js.
+First create a (http://jade-lang.com/)[Jade] template. Be sure to render it in index.js.
 
 #Controller
 Use [https://docs.angularjs.org/guide/controller](Angular) to create a controller for your Jade file. Controller files are stored in Public/javascripts/controllers. It would be a good idea to agree on some naming convention for these files in the future.
